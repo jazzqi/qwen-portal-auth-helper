@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "id": "qwen-portal-auth-helper",
+    "name": "Qwen Portal Auth Helper",
+    "description": "Automate qwen-portal OAuth authentication - solves interactive TTY problem with tmux",
+    "version": "1.0.0",
+    "author": {
+      "name": "Bessent",
+      "email": "",
+      "url": "https://github.com/jazzqi"
+    },
+    "repository": "https://github.com/jazzqi/qwen-portal-auth-helper",
+    "license": "MIT",
+    "keywords": ["qwen", "oauth", "authentication", "automation", "tmux"],
+    "categories": ["authentication", "troubleshooting"],
+    "tags": ["qwen-portal", "oauth", "automation", "cron", "maintenance"],
+    "compatibility": {
+      "openclaw": ">=2026.3.0"
+    },
+    "dependencies": {
+      "binaries": ["tmux", "openclaw"],
+      "skills": []
+    },
+    "installation": {
+      "type": "clawhub",
+      "command": "clawhub install qwen-portal-auth-helper"
+    },
+    "entrypoints": {
+      "main": "index.js",
+      "scripts": {
+        "get-link": "scripts/get-qwen-oauth-link.sh",
+        "check-health": "scripts/check-qwen-auth.sh",
+        "reset-task": "scripts/reset-task-state.py"
+      }
+    },
+    "metadata": {
+      "created": "2026-03-09T08:10:00+08:00",
+      "updated": "2026-03-09T08:10:00+08:00",
+      "source": "based on 2026-03-09 practical experience",
+      "quality": {
+        "documentation": "complete",
+        "examples": "included",
+        "testing": "manual",
+        "stability": "production-ready"
+      }
+    }
+  }
+}
